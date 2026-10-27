@@ -13,7 +13,6 @@
   <img src="https://img.shields.io/badge/Project-WaterBridge-1f6feb" alt="WaterBridge">
   <img src="https://img.shields.io/badge/Team-SKN29%20Final%204-0ea5e9" alt="SKN29 Final 4 Team">
   <img src="https://img.shields.io/badge/State%20Contract-TEAM__APPROVED%20v1.0.0-10b981" alt="State Contract TEAM APPROVED v1.0.0">
-  <img src="https://img.shields.io/badge/Status-In%20Development-f59e0b" alt="Status In Development">
 </p>
 
 > **교육용 팀 프로젝트입니다.** 실제 SK매직 운영 서비스나 공식 고객지원 채널이 아니며, 실제 개인정보 대신 공개 가능한 구조화 데이터와 합성 시나리오를 사용합니다.
