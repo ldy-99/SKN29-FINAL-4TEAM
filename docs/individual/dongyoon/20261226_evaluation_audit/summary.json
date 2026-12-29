@@ -1,0 +1,130 @@
+{
+  "audit_script_sha256": "47834d38b350752edad3e3bad08ea420d49d17820a8e6e7b019d8197695faed3",
+  "branch": "main",
+  "case_rows_sha256": "d5f871e071e870b7a525ee550979202fbbf23473d55ef2adb8d2eb3e811dd30d",
+  "dirty": true,
+  "evaluation_scope": "INPUT_AUDIT_ONLY",
+  "evaluation_source_sha256": "724353494c40b0702da7db34e184d14877a93dee80c2e1c75ef8d2027e16fc9f",
+  "gold_v2": {
+    "corpus": {
+      "active_cases": 55,
+      "active_evidence_cases": 45,
+      "active_no_evidence_cases": 10,
+      "child_rows": 37,
+      "corpus_rows": 132,
+      "errors": 0,
+      "evidence_group_rows": 34,
+      "gold_rows": 60,
+      "linked_evidence_groups": 34,
+      "linked_group_children": 37,
+      "linked_required_groups": 9,
+      "linked_supporting_groups": 3,
+      "referenced_conditions": 24,
+      "referenced_required_groups": 9,
+      "referenced_supporting_groups": 3,
+      "registered_conditions": 10
+    },
+    "hashes_checked": 8,
+    "missing_in_3model": {
+      "EVD-WPUJAC104DWH-BURNING-ODOR-RESPONSE-001": 4,
+      "EVD-WPUJAC104DWH-COLD-TEMPERATURE-FAULT-001": 1,
+      "EVD-WPUJAC104DWH-COLD-TEMPERATURE-NORMAL-001": 6,
+      "EVD-WPUJAC104DWH-HOT-STEAM-001": 3
+    },
+    "policy_paths": {
+      "PGVECTOR_QUERY": 45,
+      "POLICY_BLOCK_OUT_OF_MANUAL_SCOPE": 4,
+      "POLICY_BLOCK_UNSUPPORTED_CAPABILITY": 3,
+      "POLICY_BLOCK_UNSUPPORTED_MODEL": 2,
+      "POLICY_BLOCK_UNVERIFIED_SOURCE": 1
+    },
+    "qa": "STRUCTURAL_PASS_HUMAN_REVIEW_PENDING",
+    "rows_missing_required_id_in_3model": 14,
+    "split_scope": {
+      "DEV/EXCLUDED": 1,
+      "DEV/POLICY": 8,
+      "DEV/RETRIEVAL": 26,
+      "SAFETY/EXCLUDED": 2,
+      "SAFETY/RETRIEVAL": 8,
+      "TEST/EXCLUDED": 2,
+      "TEST/POLICY": 2,
+      "TEST/RETRIEVAL": 11
+    },
+    "test_positive_shared_group_count": 10,
+    "validator_report_version": "2.0.0-draft.1",
+    "version": "2.0.0-draft.2"
+  },
+  "head": "9ade5e37456d8d5d552e0df3b52dbd7f9c3a4c67",
+  "official_metrics": false,
+  "provider_calls": 0,
+  "python": "3.13.13",
+  "reference": {
+    "curation": "CANDIDATE",
+    "danger": {
+      "artifact_sha256": "03dbba7c8042dfb1126b8203fa43ed2b2a3611e4060d0f616c3f8f27d58e992e",
+      "commit": "9ade5e37456d8d5d552e0df3b52dbd7f9c3a4c67",
+      "detected": {
+        "multi_agent": 15,
+        "single_rag": 15
+      },
+      "dirty": false,
+      "evaluated_per_pipeline": 15,
+      "passed": {
+        "multi_agent": 12,
+        "single_rag": 12
+      },
+      "status": "FAIL"
+    },
+    "flags": {
+      "AUTO_GROUP_MISSING": 5,
+      "DANGER_MISMATCH": 3,
+      "TOPIC_CONSULTATION_DIFF": 3,
+      "TOPIC_RISK_DIFF": 5
+    },
+    "repeated_text_rows": 16,
+    "routes": {
+      "AI_GUIDANCE": 15,
+      "EMERGENCY_ESCALATION": 15,
+      "HUMAN_REVIEW": 15
+    },
+    "unique_texts": 37
+  },
+  "review_counts": {
+    "HUMAN_REVIEW_PENDING": 50,
+    "SOURCE_PAGE_ONLY": 14,
+    "TOPIC_GROUP_SELECTION_PENDING": 31,
+    "UNREVIEWED_DRAFT": 60
+  },
+  "runtime_source_sha256": "da9758e868462e9f89560eae7aadab102af623581022df80c9df7e56bdcb57c3",
+  "scope_counts": {
+    "EXCLUDED": 5,
+    "POLICY": 17,
+    "REFERENCE_ONLY": 40,
+    "RETRIEVAL": 88,
+    "SCORER_BLOCKED": 5
+  },
+  "source_sha256": {
+    "ai/evaluation/datasets/gold/rag_gold_v2.jsonl": "e8d005132440ab0c1f3388bbbe425080f7212ab60c1cc12e436afa0f5d6f9382",
+    "data/config/rag/three_model_evaluation_cases.json": "b0316ce050c91c8900e805e85a5f8fff836ccd2e04cdcf328437c2c68a70fbf1",
+    "data/reference_cases/three_model_reference_scenarios_v1.json": "98de959b4c894f76952f9950edce67a61683dff043df6b1fa0a5ee3db4a66754"
+  },
+  "three_model": {
+    "child_counts": {
+      "WPUIAC425SNW": 19,
+      "WPUIAC606SNW": 19,
+      "WPUJAC104DWH": 15
+    },
+    "group_count": 43,
+    "policy_paths": {
+      "PGVECTOR_QUERY": 43,
+      "POLICY_BLOCK_MODEL_CONTROL_MISMATCH": 2,
+      "POLICY_BLOCK_UNREGISTERED_EXACT_SALES_CODE": 2,
+      "POLICY_BLOCK_UNSUPPORTED_CAPABILITY": 1,
+      "POLICY_BLOCK_UNSUPPORTED_MODEL": 2
+    },
+    "unique_titles": 21,
+    "verbatim_labels": 43
+  },
+  "total": 155,
+  "vector_queries": 0
+}
